@@ -28,4 +28,3 @@ dist-ssr
 *.vars
 .wrangler
 _worker.bundle
-.env*
